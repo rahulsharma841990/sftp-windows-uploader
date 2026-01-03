@@ -1,0 +1,49 @@
+{
+    "name": "direct-uploader",
+    "version": "1.0.0",
+    "description": "Right-click upload to server utility",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "pack": "electron-builder --dir",
+        "dist": "electron-builder"
+    },
+    "keywords": [
+        "electron",
+        "sftp",
+        "upload"
+    ],
+    "author": {
+        "name": "Rahul Sharma",
+        "email": "rahulsharma841990@gmail.com"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "ssh2-sftp-client": "^10.0.3"
+    },
+    "devDependencies": {
+        "electron": "^28.0.0",
+        "electron-builder": "^24.13.3"
+    },
+    "build": {
+        "appId": "com.directuploader.app",
+        "copyright": "Copyright © 2026 Rahul Sharma",
+        "win": {
+            "target": "nsis"
+        },
+        "nsis": {
+            "oneClick": false,
+            "perMachine": false,
+            "allowToChangeInstallationDirectory": true,
+            "include": "build/installer.nsh"
+        },
+        "files": [
+            "main.js",
+            "index.html",
+            "renderer.js",
+            "styles.css",
+            "package.json",
+            "node_modules/ssh2-sftp-client"
+        ]
+    }
+}

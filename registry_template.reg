@@ -1,0 +1,30 @@
+Windows Registry Editor Version 5.00
+
+; ==============================================================================
+; REPLACE "PATH_TO_YOUR_EXE" WITH THE ACTUAL DOUBLE-BACKSLASHED PATH TO YOUR EXE
+; Example: "D:\\htdocs\\direct_uploader\\dist\\win-unpacked\\direct-uploader.exe"
+; ==============================================================================
+
+; File Context Menu
+[HKEY_CLASSES_ROOT\*\shell\DirectUploader]
+@="Upload to Server"
+"Icon"="PATH_TO_YOUR_EXE"
+
+[HKEY_CLASSES_ROOT\*\shell\DirectUploader\command]
+@="\"PATH_TO_YOUR_EXE\" \"%1\""
+
+; Folder Context Menu
+[HKEY_CLASSES_ROOT\Directory\shell\DirectUploader]
+@="Upload to Server"
+"Icon"="PATH_TO_YOUR_EXE"
+
+[HKEY_CLASSES_ROOT\Directory\shell\DirectUploader\command]
+@="\"PATH_TO_YOUR_EXE\" \"%1\""
+
+; Folder Background Context Menu
+[HKEY_CLASSES_ROOT\Directory\Background\shell\DirectUploader]
+@="Upload to Server"
+"Icon"="PATH_TO_YOUR_EXE"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\DirectUploader\command]
+@="\"PATH_TO_YOUR_EXE\" \"%V\""
